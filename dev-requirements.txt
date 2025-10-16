@@ -1,0 +1,2 @@
+# The only dev package necessary is `tox` in order to run the different environments used for testing, linting and releasing.
+tox
