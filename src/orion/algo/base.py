@@ -280,7 +280,8 @@ class BaseAlgorithm(object, metaclass=ABCMeta):
     @property
     def space(self):
         """Domain of problem associated with this algorithm's instance."""
-        return self._space
+        """TODO: Implement this function"""
+        pass
 
     @space.setter
     def space(self, space_):

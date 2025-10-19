@@ -110,10 +110,6 @@ def reshape(space, shape_requirement):
     if shape_requirement is None:
         return space
 
-    # We assume shape_requirement == 'flattened'
-
-    reshaped_space = ReshapedSpace(space)
-
     for dim_index, dim in enumerate(space.values()):
         if not dim.shape or numpy.prod(dim.shape) == 1:
             reshaped_space.register(
@@ -603,8 +599,8 @@ class TransformedDimension(object):
     NO_DEFAULT_VALUE = Dimension.NO_DEFAULT_VALUE
 
     def __init__(self, transformer, original_dimension):
-        self.original_dimension = original_dimension
-        self.transformer = transformer
+        """TODO: Implement this function"""
+        pass
 
     def transform(self, point):
         """Expose `Transformer.transform` interface from underlying instance."""

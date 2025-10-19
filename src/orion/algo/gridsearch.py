@@ -204,9 +204,8 @@ class GridSearch(BaseAlgorithm):
             trials to complete), in which case it will return None.
 
         """
-        if self.grid is None:
-            self._initialize()
-        return self.grid
+        """TODO: Implement this function"""
+        pass
 
     @property
     def is_done(self):
